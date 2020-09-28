@@ -1,0 +1,1 @@
+Engel, F., & Schlager, S. (2019). RDFBones – making research explicit: an extensible digital standard for research data. Anthropologischer Anzeiger, 76(3), 245–257. doi: 2019/0882
