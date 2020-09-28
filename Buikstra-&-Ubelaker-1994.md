@@ -1,0 +1,1 @@
+Buikstra, J. E., & Ubelaker, D. H. (1994). Standards for Data Collection from Human Skeletal Remains. In Arkansas Archaeological Survey Research Series. Fayetteville: Arkansas Archaeological Survey.
