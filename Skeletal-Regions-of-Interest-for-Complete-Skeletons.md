@@ -81,7 +81,7 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 
 ## Vertebrae (grouped)
 
-| Description on Coding Form    | Anatomical Region of Interest |
+| Description on Coding Form    | Anatomical Region of Interest | (grouped)
 | :--                           | :--                           |
 | C3-C6 Centra #Present         | |
 | C3-C6 Centra #Complete        | |
@@ -105,7 +105,7 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 | 11th L                     | rdfbones:EntireBoneOrgan_fma8532 |
 | 11th R                     | rdfbones:EntireBoneOrgan_fma8531 |
 
-# Ribs (grouped)
+## Ribs (grouped)
 
 | Description on Coding Form | Anatomical Region of Interest |
 | :--                        | :--                           |
@@ -115,3 +115,118 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 | 3-10 R #Complete           | |
 | 3-10 Unsided #Present      | |
 | 3-10 Unsided #Complete     | |
+
+## Long Bones (grouped)
+
+| Description on Coding Form             | Anatomical Region of Interest |
+| :--                                    | :--                           |
+| Left Humerus Proximal Epiphysis        | |
+| Left Humerus Diaphysis Proximal Third  | |
+| Left Humerus Diaphysis Middle Third    | |
+| Left Humerus Diaphysis Distal Third    | |
+| Left Humerus Distal Epiphysis          | |
+| Right Humerus Proximal Epiphysis       | |
+| Right Humerus Diaphysis Proximal Third | |
+| Right Humerus Diaphysis Middle Third   | |
+| Right Humerus Diaphysis Distal Third   | |
+| Right Humerus Distal Epiphysis         | |
+| Left Radius Proximal Epiphysis         | |
+| Left Radius Diaphysis Proximal Third   | |
+| Left Radius Diaphysis Middle Third     | |
+| Left Radius Diaphysis Distal Third     | |
+| Left Radius Distal Epiphysis           | |
+| Right Radius Proximal Epiphysis        | |
+| Right Radius Diaphysis Proximal Third  | |
+| Right Radius Diaphysis Middle Third    | |
+| Right Radius Diaphysis Distal Third    | |
+| Right Radius Distal Epiphysis          | |
+| Left Ulna Proximal Epiphysis           | |
+| Left Ulna Diaphysis Proximal Third     | |
+| Left Ulna Diaphysis Middle Third       | |
+| Left Ulna Diaphysis Distal Third       | | 
+| Left Ulna Distal Epiphysis             | |
+| Right Ulna Proximal Epiphysis          | |
+| Right Ulna Diaphysis Proximal Third    | |
+| Right Ulna Diaphysis Middle Third      | |
+| Right Ulna Diaphysis Distal Third      | |
+| Right Ulna Distal Epiphysis            | |
+| Left Femur Proximal Epiphysis          | |
+| Left Femur Diaphysis Proximal Third    | |
+| Left Femur Diaphysis Middle Third      | |
+| Left Femur Diaphysis Distal Third      | |
+| Left Femur Distal Epiphysis            | |
+| Right Femur Proximal Epiphysis         | |
+| Right Femur Diaphysis Proximal Third   | |
+| Right Femur Diaphysis Middle Third     | |
+| Right Femur Diaphysis Distal Third     | |
+| Right Femur Distal Epiphysis           | |
+| Left Tibia Proximal Epiphysis          | |
+| Left Tibia Diaphysis Proximal Third    | |
+| Left Tibia Diaphysis Middle Third      | |
+| Left Tibia Diaphysis Distal Third      | |
+| Left Tibia Distal Epiphysis            | |
+| Right Tibia Proximal Epiphysis         | |
+| Right Tibia Diaphysis Proximal Third   | |
+| Right Tibia Diaphysis Middle Third     | |
+| Right Tibia Diaphysis Distal Third     | |
+| Right Tibia Distal Epiphysis           | |
+| Left Fibula Proximal Epiphysis         | |
+| Left Fibula Diaphysis Proximal Third   | |
+| Left Fibula Diaphysis Middle Third     | |
+| Left Fibula Diaphysis Distal Third     | |
+| Left Fibula Distal Epiphysis           | |
+| Right Fibula Proximal Epiphysis        | |
+| Right Fibula Diaphysis Proximal Third  | |
+| Right Fibula Diaphysis Middle Third    | |
+| Right Fibula Diaphysis Distal Third    | |
+| Right Fibula Distal Epiphysis          | |
+
+## Hand
+
+| Description on Coding Form    | Anatomical Region of Interest |
+| :--                           | :--                           | 
+| #Carpals L Present            | |
+| #Carpals L Complete           | |
+| #Carpals R Present            | |
+| #Carpals R Complete           | |
+| #Carpals Unsided Present      | rdfbones:EntireBoneOrgan_fma23889 |
+| #Carpals Unsided Complete     | rdfbones:EntireBoneOrgan_fma23889 | 
+| #Metacarpals L Present        | |
+| #Metacarpals L Complete       | |
+| #Metacarpals R Present        | |
+| #Metacarpals R Complete       | |
+| #Metacarpals Unsided Present  | rdfbones:EntireBoneOrgan_fma9612 |
+| #Metacarpals Unsided Complete | rdfbones:EntireBoneOrgan_fma9612 |
+| #Phalanges L Present          | |
+| #Phalanges L Complete         | | 
+| #Phalanges R Present          | |
+| #Phalanges R Complete         | |
+| #Phalanges Unsided Present    | rdfbones:EntireBoneOrgan_fma23914 |
+| #Phalanges Unsided Complete   | rdfbones:EntireBoneOrgan_fma23914 |
+
+## Foot
+
+| Description on Coding Form    | Anatomical Region of Interest     |
+| :--                           | :--                               |
+| Left Talus                    | rdfbones:EntireBoneOrgan_fma24483 |
+| Right Talus                   | rdfbones:EntireBoneOrgan_fma24482 |
+| Left Calcaneus                | rdfbones:EntireBoneOrgan_fma24498 |
+| Right Calcaneus               | rdfbones:EntireBoneOrgan_fma24497 |
+| #Tarsals L Present            | |
+| #Tarsals L Complete           | |
+| #Tarsals R Present            | |
+| #Tarsals R Complete           | |
+| #Tarsals Unsided Present      | rdfbones:EntireBoneOrgan_fma24491 |
+| #Tarsals Unsided Complete     | rdfbones:EntireBoneOrgan_fma24491 |
+| #Metatarsals L Present        | |
+| #Metatarsals L Complete       | |
+| #Metatarsals R Present        | |
+| #Metatarsals R Complete       | |
+| #Metatarsals Unsided Present  | rdfbones:EntireBoneOrgan_fma24492 |
+| #Metatarsals Unsided Complete | rdfbones:EntireBoneOrgan_fma24492 |
+| #Phalanges L Present          | |
+| #Phalanges L Complete         | |
+| #Phalanges R Present          | |
+| #Phalanges R Complete         | |
+| #Phalanges Unsided Present    | rdfbones:EntireBoneOrgan_fma24493 |
+| #Phalanges Unsided Complete   | rdfbones:EntireBoneOrgan_fma24493 |
