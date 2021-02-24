@@ -81,16 +81,16 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 
 ## Vertebrae (grouped)
 
-| Description on Coding Form    | Anatomical Region of Interest | (grouped)
+| Description on Coding Form    | Anatomical Region of Interest |
 | :--                           | :--                           |
-| C3-C6 Centra #Present         | |
-| C3-C6 Centra #Complete        | |
-| C3-C6 Neural Arches #Present  | |
-| C3-C6 Neural Arches #Complete | |
-| T1-T9 Centra #Present         | |
-| T1-T9 Centra #Complete        | |
-| T1-T9 Neural Arches #Present  | |
-| T1-T9 Neural Arches #Complete | |
+| #C3-C6 Centra Present         | |
+| #C3-C6 Centra Complete        | |
+| #C3-C6 Neural Arches Present  | |
+| #C3-C6 Neural Arches Complete | |
+| #T1-T9 Centra Present         | |
+| #T1-T9 Centra Complete        | |
+| #T1-T9 Neural Arches Present  | |
+| #T1-T9 Neural Arches Complete | |
 | Sternum Manubrium             | |
 | Sternum Body                  | |
 
