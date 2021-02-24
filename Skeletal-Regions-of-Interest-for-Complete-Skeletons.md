@@ -6,41 +6,41 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 
 ## Cranial Bones and Joint Surfaces
 
-| Description on Coding Form | Corresponding Class defining Skeletal Region of Interest |
-| :--                        | :--                                                      |
+| Description on Coding Form | Anatomical Region of Interest     |
+| :--                        | :--                               |
 | Frontal L(eft)             | | 
 | Frontal R(ight)            | |
-| Parietal L                 | rdfbones:EntireBonyPartOfLeftParietalBone |
-| Parietal R                 | rdfbones:EntireBonyPartOfRightParietalBone |
+| Parietal L                 | rdfbones:EntireBoneOrgan_fma52789 |
+| Parietal R                 | rdfbones:EntireBoneOrgan_fma52788 |
 | Occipital L                | |
 | Occipital R                | |
-| Temporal L                 | rdfbones:EntireBonyPartOfLeftTemporalBone |
-| Temporal R                 | rdfbones:EntireBonyPartOfRightTemporalBone |
+| Temporal L                 | rdfbones:EntireBoneOrgan_fma52739 |
+| Temporal R                 | rdfbones:EntireBoneOrgan_fma52738 |
 | TMJ L                      | |
 | TMJ R                      | |
 | Sphenoid L                 | |
 | Sphenoid R                 | |
-| Zygomatic L                | rdfbones:EntireBonyPartOfLeftZygomaticBone |
-| Zygomatic R                | rdfbones:EntireBonyPartOfRightZygomaticBone |
-| Maxilla L                  | rdfbones:EntireBonyPartOfLeftMaxilla |
-| Maxilla R                  | rdfbones:EntireBonyPartOfRightMaxilla |
-| Palatine L                 | rdfbones:EntireBonyPartOfLeftPalatineBone |
-| Palatine R                 | rdfbones:EntireBonyPartOfRightPalatineBone |
+| Zygomatic L                | rdfbones:EntireBoneOrgan_fma52893 |
+| Zygomatic R                | rdfbones:EntireBoneOrgan_fma52892 |
+| Maxilla L                  | rdfbones:EntireBoneOrgan_fma53650 |
+| Maxilla R                  | rdfbones:EntireBoneOrgan_fma53649 |
+| Palatine L                 | rdfbones:EntireBoneOrgan_fma53656 |
+| Palatine R                 | rdfbones:EntireBoneOrgan_fma53655 |
 | Mandible L                 | |
 | Mandible R                 | |
 
 ## Postcranial Bones and Joint Surfaces
 
-| Description on Coding Form | Corresponding Class defining Skeletal Region of Interest |
-| :--                        | :--                                                      |
-| Clavicle L(eft)            | rdfbones:EntireBonyPartOfLeftClavicle |
-| Clavicle R(ight)           | rdfbones:EntireBonyPartOfRightClavicle 
-| Scapula Body L             | rdfbones:EntireBonyPartOfLeftScapula |
-| Scapula Body R             | rdfbones:EntireBonyPartOfRightScapula |
+| Description on Coding Form | Anatomical Region of Interest     |
+| :--                        | :--                               |
+| Clavicle L(eft)            | rdfbones:EntireBoneOrgan_fma13323 |
+| Clavicle R(ight)           | rdfbones:EntireBoneOrgan_fma13322 | 
+| Scapula Body L             | rdfbones:EntireBoneOrgan_fma13396 |
+| Scapula Body R             | rdfbones:EntireBoneOrgan_fma13395 |
 | Scapula Glenoid f. L       | |
 | Scapula Glenoid f. R       | |
-| Patella L                  | rdfbones:EntireBonyPartOfLeftPatella |
-| Patella R                  | rdfbones:EntireBonyPartOfRightPatella |
+| Patella L                  | rdfbones:EntireBoneOrgan_fma24487 |
+| Patella R                  | rdfbones:EntireBoneOrgan_fma24487 |
 | Sacrum L                   | |
 | Sacrum R                   | |
 | Os Coxae Ilium L           | |
@@ -53,3 +53,65 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 | Os Coxae Acetabulum R      | |
 | Os Coxae Auric. Surface L  | |
 | Os Coxae Auric. Surface R  | |
+
+## Vertebrae (individual)
+
+| Description on Coding Form | Anatomical Region of Interest |
+| :--                        | :--                           |
+| C1 Centrum                 | |
+| C1 Neural Arch             | | 
+| C2 Centrum                 | |
+| C2 Neural Arch             | |
+| C7 Centrum                 | |
+| C7 Neural Arch             | |
+| T10 Centrum                | |
+| T10 Neural Arch            | |
+| T11 Centrum                | |
+| T11 Nerual Arch            | |
+| L1 Centrum                 | |
+| L1 Neural Arch             | |
+| L2 Centrum                 | |
+| L2 Nerual Arch             | |
+| L3 Centrum                 | |
+| L3 Neural Arch             | |
+| L4 Centrum                 | |
+| L4 Neural Arch             | |
+| L5 Centrum                 | |
+| L5 Neural Arch             | |
+
+## Vertebrae (grouped)
+
+| Description on Coding Form    | Anatomical Region of Interest |
+| :--                           | :--                           |
+| C3-C6 Centra #Present         | |
+| C3-C6 Centra #Complete        | |
+| C3-C6 Neural Arches #Present  | |
+| C3-C6 Neural Arches #Complete | |
+| T1-T9 Centra #Present         | |
+| T1-T9 Centra #Complete        | |
+| T1-T9 Neural Arches #Present  | |
+| T1-T9 Neural Arches #Complete | |
+| Sternum Manubrium             | |
+| Sternum Body                  | |
+
+## Ribs (individual)
+
+| Description on Coding Form | Anatomical Region of Interest    |
+| :--                        | :--                              |
+| 1st L                      | rdfbones:EntireBoneOrgan_fma7987 |
+| 1st R                      | rdfbones:EntireBoneOrgan_fma7857 | 
+| 2nd L                      | rdfbones:EntireBoneOrgan_fma8012 |
+| 2nd R                      | rdfbones:EntireBoneOrgan_fma7882 |
+| 11th L                     | rdfbones:EntireBoneOrgan_fma8532 |
+| 11th R                     | rdfbones:EntireBoneOrgan_fma8531 |
+
+# Ribs (grouped)
+
+| Description on Coding Form | Anatomical Region of Interest |
+| :--                        | :--                           |
+| 3-10 L #Present            | |
+| 3-10 L #Complete           | |
+| 3-10 R #Present            | |
+| 3-10 R #Complete           | |
+| 3-10 Unsided #Present      | |
+| 3-10 Unsided #Complete     | |
