@@ -109,12 +109,12 @@ The skeletal inventory for relatively complete skeletons does not cover all elem
 
 | Description on Coding Form | Anatomical Region of Interest |
 | :--                        | :--                           |
-| 3-10 L #Present            | |
-| 3-10 L #Complete           | |
-| 3-10 R #Present            | |
-| 3-10 R #Complete           | |
-| 3-10 Unsided #Present      | |
-| 3-10 Unsided #Complete     | |
+| #3-10 L Present            | |
+| #3-10 L Complete           | |
+| #3-10 R Present            | |
+| #3-10 R Complete           | |
+| #3-10 Unsided Present      | |
+| #3-10 Unsided Complete     | |
 
 ## Long Bones (grouped)
 
